@@ -1,0 +1,135 @@
+@use "../utilities/variables" as *;
+
+main {
+    flex-grow: 1;
+    width: 90%;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+// Tipografías base
+h1 {
+    font-family: 'BioRhyme', serif;
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 1.25rem;
+}
+
+h2 {
+    font-family: 'Racing Sans One', sans-serif;
+    text-align: center;
+    font-size: 2.3rem;
+    margin-bottom: 1.25rem;
+}
+
+h3,
+h4 {
+    font-family: 'BioRhyme', serif;
+    text-align: center;
+    font-size: 1.7rem;
+    margin-bottom: 0.85rem;
+}
+
+p {
+    font-family: 'Lato', sans-serif;
+    font-size: 1.15rem;
+    line-height: 1.6;
+    text-align: center;
+}
+
+// Secciones
+.bienvenidos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1rem;
+}
+
+.servicios-destacados {
+    font-family: 'Racing Sans One', sans-serif;
+    padding: 1.5rem;
+    font-size: 2.2rem;
+    text-align: center;
+}
+
+// Imágenes y textos de servicios
+.img-camara,
+.img-alarma {
+    width: 100%;
+    border-radius: 24px;
+    object-fit: cover;
+}
+
+.p-camara,
+.p-alarma {
+    font-family: 'Lato', sans-serif;
+    font-size: 1.15rem;
+    text-align: center;
+}
+
+// Grid de servicios respetando tus grid-areas
+.grid-text {
+    display: grid;
+    grid-template-areas:
+        "img1 ."
+        "img1 p1"
+        "img1 sub1"
+        "img1 btn1"
+        "img1 ."
+        ". img2"
+        "p2 img2"
+        "sub2 img2"
+        "btn2 img2"
+        ". img2";
+    justify-items: center;
+    align-items: center;
+    column-gap: 2.5rem;
+    row-gap: 1.75rem;
+    padding: 3.5rem 1rem;
+
+    .img-camara-grid {
+        grid-area: img1;
+    }
+
+    .h3-camara {
+        grid-area: p1;
+    }
+
+    .p-camara {
+        grid-area: sub1;
+    }
+
+    .btn-grid {
+        grid-area: btn1;
+    }
+
+    .img-alarma-grid {
+        grid-area: img2;
+    }
+
+    .h4-alarma {
+        grid-area: p2;
+    }
+
+    .p-alarma {
+        grid-area: sub2;
+    }
+
+    .btn-grid2 {
+        grid-area: btn2;
+    }
+
+    // Media query responsive para mobile/tablet (para que no quede apretado)
+    @media (max-width: 768px) {
+        grid-template-areas:
+            "img1"
+            "p1"
+            "sub1"
+            "btn1"
+            "img2"
+            "p2"
+            "sub2"
+            "btn2";
+    }
+}

@@ -5,6 +5,8 @@ $color-primary: #0d6efd;
 $color-primary-dark: #0a58ca;
 $color-dropdown-hover-bg: #e7f1ff;
 $color-white: #ffffff;
+$color-footer-bg: #58a5ee;
+
 
 // Transiciones y animaciones
 $transition-smooth: color 0.3s ease, background-color 0.3s ease, transform 0.2s ease;
@@ -12,7 +14,14 @@ $transition-toggler: transform 0.2s ease, box-shadow 0.2s ease;
 
 
 // Tipografías
+
+@import url('https://fonts.googleapis.com/css2?family=BioRhyme:wght@400;700&family=Lato:ital,wght@0,400;0,700;1,400&family=Racing+Sans+One&display=swap');
+
+// Variables de tipografía
+$font-title: 'BioRhyme', serif;
+$font-accent: 'Racing Sans One', sans-serif;
+$font-body: 'Lato', sans-serif;
+$font-heading: 'Racing Sans One', sans-serif;
 $font-primary: 'Lato', sans-serif;
-$font-heading: 'BioRhyme', serif;
 
 

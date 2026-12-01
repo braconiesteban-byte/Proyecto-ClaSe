@@ -1,18 +1,208 @@
-/* Error: Undefined variable.
- *   ,
- * 4 |     background-color: $color-footer-bg;
- *   |                       ^^^^^^^^^^^^^^^^
- *   '
- *   sass\layout\_footer.scss 4:23  @use
- *   sass\main.scss 9:1             root stylesheet */
-
-body::before {
-  font-family: "Source Code Pro", "SF Mono", Monaco, Inconsolata, "Fira Mono",
-      "Droid Sans Mono", monospace, monospace;
-  white-space: pre;
-  display: block;
-  padding: 1em;
-  margin-bottom: 1em;
-  border-bottom: 2px solid black;
-  content: "Error: Undefined variable.\a   \2577 \a 4 \2502      background-color: $color-footer-bg;\d\a   \2502                        ^^^^^^^^^^^^^^^^\a   \2575 \a   sass\\layout\\_footer.scss 4:23  @use\a   sass\\main.scss 9:1             root stylesheet";
+@import url("https://fonts.googleapis.com/css2?family=BioRhyme:wght@400;700&family=Lato:ital,wght@0,400;0,700;1,400&family=Racing+Sans+One&display=swap");
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 2rem;
+  background-color: #58a5ee;
 }
+header .logo {
+  width: 220px;
+  height: auto;
+}
+header a {
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.navbar .navbar-brand {
+  color: #58a5ee;
+}
+.navbar .nav-item.dropdown {
+  position: relative;
+}
+.navbar .dropdown-menu {
+  left: auto !important;
+  right: 0 !important;
+}
+.navbar .nav-link,
+.navbar .navbar-brand,
+.navbar .dropdown-item {
+  transition: color 0.3s ease, background-color 0.3s ease, transform 0.2s ease;
+}
+.navbar .nav-link:hover,
+.navbar .navbar-brand:hover,
+.navbar .dropdown-item:hover {
+  color: #0d6efd !important;
+  transform: translateY(-2px);
+}
+.navbar .nav-link:focus,
+.navbar .navbar-brand:focus,
+.navbar .dropdown-item:focus {
+  outline: 2px solid #0d6efd;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+.navbar .nav-link:active,
+.navbar .navbar-brand:active,
+.navbar .dropdown-item:active {
+  transform: scale(0.95);
+  color: #0a58ca !important;
+}
+.navbar .dropdown-item:hover {
+  background-color: #e7f1ff;
+  color: #0d6efd;
+  padding-left: 1.5rem;
+}
+.navbar .navbar-toggler {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.navbar .navbar-toggler:hover {
+  transform: scale(1.05);
+}
+.navbar .navbar-toggler:focus {
+  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.4);
+}
+.navbar .navbar-toggler:active {
+  transform: scale(0.92);
+}
+
+footer {
+  background-color: #58a5ee;
+  width: 100%;
+  padding: 1.25rem 1rem;
+}
+footer .encontranos {
+  font-family: "Racing Sans One", sans-serif;
+  font-size: 1.1rem;
+  text-align: center;
+  color: #ffffff;
+}
+footer .rrss-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 0;
+}
+footer .rrss-list .rrss {
+  height: 38px;
+  width: auto;
+  transition: transform 0.2s ease;
+}
+footer .rrss-list .rrss:hover {
+  transform: scale(1.1);
+}
+footer .derechos {
+  font-family: "Lato", sans-serif;
+  font-size: 0.95rem;
+  text-align: center;
+  color: #ffffff;
+  padding: 0;
+}
+
+main {
+  flex-grow: 1;
+  width: 90%;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+h1 {
+  font-family: "BioRhyme", serif;
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 1.25rem;
+}
+
+h2 {
+  font-family: "Racing Sans One", sans-serif;
+  text-align: center;
+  font-size: 2.3rem;
+  margin-bottom: 1.25rem;
+}
+
+h3,
+h4 {
+  font-family: "BioRhyme", serif;
+  text-align: center;
+  font-size: 1.7rem;
+  margin-bottom: 0.85rem;
+}
+
+p {
+  font-family: "Lato", sans-serif;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.bienvenidos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+}
+
+.servicios-destacados {
+  font-family: "Racing Sans One", sans-serif;
+  padding: 1.5rem;
+  font-size: 2.2rem;
+  text-align: center;
+}
+
+.img-camara,
+.img-alarma {
+  width: 100%;
+  border-radius: 24px;
+  object-fit: cover;
+}
+
+.p-camara,
+.p-alarma {
+  font-family: "Lato", sans-serif;
+  font-size: 1.15rem;
+  text-align: center;
+}
+
+.grid-text {
+  display: grid;
+  grid-template-areas: "img1 ." "img1 p1" "img1 sub1" "img1 btn1" "img1 ." ". img2" "p2 img2" "sub2 img2" "btn2 img2" ". img2";
+  justify-items: center;
+  align-items: center;
+  column-gap: 2.5rem;
+  row-gap: 1.75rem;
+  padding: 3.5rem 1rem;
+}
+.grid-text .img-camara-grid {
+  grid-area: img1;
+}
+.grid-text .h3-camara {
+  grid-area: p1;
+}
+.grid-text .p-camara {
+  grid-area: sub1;
+}
+.grid-text .btn-grid {
+  grid-area: btn1;
+}
+.grid-text .img-alarma-grid {
+  grid-area: img2;
+}
+.grid-text .h4-alarma {
+  grid-area: p2;
+}
+.grid-text .p-alarma {
+  grid-area: sub2;
+}
+.grid-text .btn-grid2 {
+  grid-area: btn2;
+}
+@media (max-width: 768px) {
+  .grid-text {
+    grid-template-areas: "img1" "p1" "sub1" "btn1" "img2" "p2" "sub2" "btn2";
+  }
+}
+
+/*# sourceMappingURL=styles.css.map */

@@ -1,0 +1,103 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 2rem;
+  background-color: #58a5ee;
+}
+header .logo {
+  width: 220px;
+  height: auto;
+}
+header a {
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.navbar .navbar-brand {
+  color: #58a5ee;
+}
+.navbar .nav-item.dropdown {
+  position: relative;
+}
+.navbar .dropdown-menu {
+  left: auto !important;
+  right: 0 !important;
+}
+.navbar .nav-link,
+.navbar .navbar-brand,
+.navbar .dropdown-item {
+  transition: color 0.3s ease, background-color 0.3s ease, transform 0.2s ease;
+}
+.navbar .nav-link:hover,
+.navbar .navbar-brand:hover,
+.navbar .dropdown-item:hover {
+  color: #0d6efd !important;
+  transform: translateY(-2px);
+}
+.navbar .nav-link:focus,
+.navbar .navbar-brand:focus,
+.navbar .dropdown-item:focus {
+  outline: 2px solid #0d6efd;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+.navbar .nav-link:active,
+.navbar .navbar-brand:active,
+.navbar .dropdown-item:active {
+  transform: scale(0.95);
+  color: #0a58ca !important;
+}
+.navbar .dropdown-item:hover {
+  background-color: #e7f1ff;
+  color: #0d6efd;
+  padding-left: 1.5rem;
+}
+.navbar .navbar-toggler {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.navbar .navbar-toggler:hover {
+  transform: scale(1.05);
+}
+.navbar .navbar-toggler:focus {
+  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.4);
+}
+.navbar .navbar-toggler:active {
+  transform: scale(0.92);
+}
+
+footer {
+  background-color: #58a5ee;
+  width: 100%;
+  padding: 1.25rem 1rem;
+}
+footer .encontranos {
+  font-family: "BioRhyme", serif;
+  font-size: 1.1rem;
+  text-align: center;
+  color: #ffffff;
+}
+footer .rrss-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 0;
+}
+footer .rrss-list .rrss {
+  height: 38px;
+  width: auto;
+  transition: transform 0.2s ease;
+}
+footer .rrss-list .rrss:hover {
+  transform: scale(1.1);
+}
+footer .derechos {
+  font-family: "Lato", sans-serif;
+  font-size: 0.95rem;
+  text-align: center;
+  color: #ffffff;
+  padding: 0;
+}
+
+/*# sourceMappingURL=style.css.map */

@@ -1,4 +1,4 @@
-@use "../utilities/variables";
+@use "../utilities/variables" as *;
 
 footer {
     background-color: $color-footer-bg;

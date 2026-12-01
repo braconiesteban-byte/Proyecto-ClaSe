@@ -1,13 +1,15 @@
 
-// sass --watch sass/main.scss style/style.css
+// sass --watch sass/main.scss styles/styles.css
 // PARTIALS
 
 
 @use "./utilities/reset";
+@use "./utilities/variables";
 
 @use "./layout/header";
 @use "./layout/footer";
 
+@use "./components/index";
 @use "./components/alarmas";
 @use "./components/asesoramiento";
 @use "./components/nosotros";
