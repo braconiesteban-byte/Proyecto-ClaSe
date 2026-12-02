@@ -1,0 +1,33 @@
+@use "./variables" as v;
+
+// MIXIN
+@mixin flex($fd, $jc, $ai, $g) {
+    display: flex;
+    flex-direction: $fd;
+    justify-content: $jc;
+    align-items: $ai;
+    gap: $g;
+}
+
+// MOBILE, TABLET y NOTEBOOK
+
+// Breakpoints mixin
+@mixin respond-to($device) {
+    @if $device =="notebook" {
+        @media (max-width: 1400px) {
+            @content;
+        }
+    }
+
+    @else if $device =="tablet" {
+        @media (max-width: 992px) {
+            @content;
+        }
+    }
+
+    @else if $device =="mobile" {
+        @media (max-width: 768px) {
+            @content;
+        }
+    }
+}

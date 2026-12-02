@@ -1,0 +1,46 @@
+@use "./variables" as v;
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+// Asegurar que toda la estructura ocupe al menos el alto total de la ventana
+html {
+    height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+
+// El main se expande y empuja el footer hasta el fondo
+main {
+    flex: 1 0 auto; // O flex-grow: 1;
+}
+
+footer {
+    flex-shrink: 0; // Evita que el footer se aplaste si el contenido crece
+}
+
+
+
+body {
+    .wsp-flotante {
+        position: fixed;
+        bottom: 25px;
+        right: 25px;
+        z-index: 1000;
+    }
+
+    .wsp-logo {
+        width: 60px;
+        height: 60px;
+    }
+}
+

@@ -120,6 +120,8 @@ p {
         grid-area: btn2;
     }
 
+
+
     // Media query responsive para mobile/tablet (para que no quede apretado)
     @media (max-width: 768px) {
         grid-template-areas:
@@ -133,3 +135,4 @@ p {
             "btn2";
     }
 }
+
